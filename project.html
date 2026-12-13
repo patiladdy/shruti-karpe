@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F2A4A">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,200..500,50;1,9..144,200..500,50&family=JetBrains+Mono:wght@400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('sk-theme')}catch(e){}if(!t){var h=new Date().getHours();t=(h>=19||h<6)?'night':'day'}d.setAttribute('data-theme',t);d.classList.add('js')})()</script>
+<title>Project — Shruti Karpe, Architect</title>
+<meta name="description" content="Project by Shruti Karpe, architect, Solapur.">
+<meta property="og:title" content="Project — Shruti Karpe, Architect">
+<meta property="og:description" content="Project by Shruti Karpe, architect, Solapur.">
+<meta property="og:image" content="assets/img/kk-built.webp">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html#cover" aria-label="Shruti Karpe — home"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38"/><path d="M8 31h24M10 31V17h20v14M10 17l10-8 10 8"/><path class="acc" d="M16 31v-6a4 4 0 0 1 8 0v6"/></svg><span><b>Shruti Karpe</b><small>Architect · Solapur</small></span></a>
+  <div class="top-right">
+    <span class="sheet-now">SHEET <b>A-00 · Cover</b></span>
+    <button class="toggle" type="button" aria-label="Switch to blueprint (night) mode"><i></i><b>DAY</b></button>
+    <a class="cta-mini" href="index.html#contact">Hire me</a>
+  </div>
+</header>
+<nav class="index" aria-label="Sheet index">
+  <span class="mono">Sheet index</span>
+  <a href="index.html#cover"><span>A-00</span>Cover</a>
+  <a href="index.html#about"><span>A-01</span>About</a>
+  <a href="index.html#education"><span>A-02</span>Education</a>
+  <a href="index.html#experience"><span>A-03</span>Experience</a>
+  <a href="index.html#projects"><span>A-04</span>Projects</a>
+  <a href="index.html#walk"><span>W-01</span>Site walk</a>
+  <a href="index.html#method"><span>M-01</span>Method</a>
+  <a href="index.html#drawings"><span>A-05</span>Drawings</a>
+  <a href="index.html#contact"><span>A-06</span>Contact</a>
+  <div class="foot">
+    <svg class="north" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15"/><path class="f" d="M17 4l5 15h-10z"/><path d="M17 19v11"/></svg>
+    <span class="mono">Scale · NTS</span>
+    <span class="mono">Rev · <span data-date></span></span>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="sheet p-hero" aria-label="Project overview">
+    <div class="grid">
+      <div>
+        <a class="arrow-link" href="index.html#projects" style="margin-bottom:22px"><svg viewBox="0 0 34 12" style="transform:scaleX(-1)"><path d="M0 6h32M27 1l5 5-5 5"/></svg> Drawing register</a><br>
+        <span class="label"><b id="pNo">P-01</b> <span id="pKind">Project</span></span>
+        <h1 class="display" id="pTitle" data-split>Project</h1>
+        <div class="dim"><span data-pno></span><i></i><span data-pstatus></span></div>
+        <p class="lead rv" id="pLede"></p>
+        <dl class="spec rv" id="pSpec"></dl>
+      </div>
+      <div class="cover-img rv-mask"><img id="pCover" alt="" fetchpriority="high"></div>
+    </div>
+    <div class="titleblock" aria-hidden="true"><div>Project<b data-ptitle></b></div><div>Sheet<b data-pno></b></div><div>Status<b data-pstatus></b></div><div>Drawn<b>SK</b></div></div>
+  </section>
+  <section class="sheet" style="padding-block:clamp(60px,8vw,110px)">
+    <div class="p-body"><span class="label">Design note</span><div id="pBody"></div></div>
+  </section>
+  <nav class="sheet-nav" id="sheetNav" aria-label="Sheets in this project"></nav>
+  <div id="groups"></div>
+  <a class="next-proj" id="nextProj" href="#" data-cursor="NEXT">
+    <img id="nextImg" alt="" loading="lazy">
+    <div class="in-copy"><span class="label" id="nextNo">Next project</span><h2 class="display" id="nextTitle"></h2></div>
+  </a>
+</main>
+<footer class="footer">
+  <span>© <span data-year></span> Shruti Karpe · Architect</span>
+  <span>Drawn in AutoCAD · built on site</span>
+  <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+</footer>
+<script src="assets/js/sizes.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/project.js"></script>
+</body>
+</html>
